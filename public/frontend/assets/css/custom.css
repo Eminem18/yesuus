@@ -1,0 +1,24 @@
+/* My use CSS */
+
+.board{
+    height: 60px;
+    width: 60px;
+    margin-top: 6px;
+}
+.ayan{
+    height: 40px;
+    width: 115px;
+    margin-left: -10px;
+    margin-top: 2px;
+}
+.ayan-24{
+    height: 70px;
+    width: 70px;
+}
+.ayan-25{
+    height: 40px;
+    width: 120px;
+    margin-top: 15px;
+}
+
+
