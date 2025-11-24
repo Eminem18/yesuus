@@ -7,7 +7,7 @@
             <div class="col-lg-6 col-md-5">
             <ul class="d-flex list-inline mb-0 gap-3 flex-wrap justify-content-center justify-content-md-end">
                 <li>
-                <a class="text-body" href="javascript:void(0);">Home</a>
+                <a class="text-body" href="javascript:void(0);">About Us </a>
                 </li>
                 <li>
                 <a class="text-body" href="javascript:void(0);">Faq's</a>
